@@ -3,6 +3,15 @@
 Record every change here before you make it, so there is always a clear trail
 between the frozen baseline and whatever is currently in the working file.
 
+## 2026-12-02 — Physical iPhone profile menu pass confirmed (documentation closeout)
+
+Status: **confirmed on the real iPhone**. The owner confirmed the published
+`2026-12-02` profile sheet scrolls, searches, closes cleanly, and lets them tap
+“My Connectors” without the old rubber-band snap-back. This closes the physical
+device box for build `2026-12-02` only. The physical box for `2026-12-01`
+remains open pending an explicit pass on its chips, chat search, approval coach,
+Library 2.0 and voice preview/send checks.
+
 ## 2026-12-02 — Profile menu becomes a scrollable, searchable sheet (published and verified)
 
 Status: **published and verified**. The owner reported that the long profile

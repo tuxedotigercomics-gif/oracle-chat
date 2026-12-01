@@ -111,8 +111,8 @@ starter bot gallery, device-local Library, safe bot template share/import and
 weekly/interval routine templates, plus the `2026-11-28` chief-of-staff routing,
 plain connector catalog and device-local bot desks.
 
-The physical iPhone Safari passes for builds `2026-11-29` and `2026-11-30` are
-confirmed; the physical passes for `2026-12-01` and `2026-12-02` remain open, as do
+The physical iPhone Safari passes for builds `2026-11-29`, `2026-11-30` and
+`2026-12-02` are confirmed; the physical pass for `2026-12-01` remains open, as do
 older device-only boxes.
 
 The original offline mockup baseline and its SHA-256 are preserved unchanged

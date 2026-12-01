@@ -12,8 +12,8 @@ OAuth callback SHA: `2adb97b605d9ffe749d3b5d83934a8ebe6ff61ad34ae5eaff1aa6f345e2
 Service-worker SHA: `6a84bda96dbf89e0c87de494a536e64e8aa7b711c95bc3517254caeebdde0c35`  
 Bridge SHA: `eb86840cf681ef57881244d87bc2f0bad57c593fb0673118c356429600661e20`  
 
-The physical iPhone passes for `2026-12-01` and `2026-12-02` are still open; the
-confirmed device passes remain `2026-11-29` and `2026-11-30`. The `2026-12-02`
+The physical iPhone passes for `2026-11-29`, `2026-11-30` and `2026-12-02` are
+confirmed; the physical pass for `2026-12-01` remains open. The `2026-12-02`
 profile menu is a scrollable, searchable phone sheet with its own Close button;
 smart chips, local chat search, the one-time approval coach, Library 2.0 and
 voice-first preview remain device-local and approval-first.

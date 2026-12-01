@@ -11,14 +11,14 @@ Rollback: `restore-live.command`
 > The desktop/host checklist lives in `MAIN-BROWSER-REGRESSION.md`.
 > Voice-call fixes are marked **VOICE FIX 2026-11-19** below.
 
-## Profile menu sheet — 2026-12-02 (harness + live + emulation verified; physical pass open)
+## Profile menu sheet — 2026-12-02 (harness + live + emulation + physical iPhone verified)
 - [x] Profile sheet fits inside the viewport at 320–430 px with a visible title and Close button (emulated)
 - [x] Menu body scrolls independently with overscroll containment; dragging no longer rubber-bands the chat list (emulated)
 - [x] “My Connectors” and the last row both stay reachable by scrolling the sheet (emulated)
 - [x] Local menu search narrows rows and stays 16px so Safari does not zoom (emulated)
 - [x] Existing approvals, bots, connectors, routines and backup host remain reachable (emulated)
-- [x] Harness, live harness and 320–430 px emulation pass; physical iPhone pass open
-- [ ] Physical iPhone pass: profile sheet scroll, search, Close and “My Connectors” tap
+- [x] Harness, live harness, 320–430 px emulation and physical iPhone pass all confirmed
+- [x] Physical iPhone pass: profile sheet scroll, search, Close and “My Connectors” tap
 
 ## Smart chips, chat search, approval coach, Library 2.0 and voice-first composer — 2026-12-01 (harness + live + emulation verified; physical pass open)
 - [x] Context chips, search, approval coach and Library controls stay readable at 320–430 px (emulated)
